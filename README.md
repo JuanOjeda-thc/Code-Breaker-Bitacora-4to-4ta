@@ -1,1 +1,1 @@
-# Code-Breaker-Bitacora-4to-4ta
+Despues de organizarnos de como hariamos el trabajo empeze con el SQL, me encarge de las tablas de jugadores y partida, definiendo lo basico mas que nada tratando de ver como iniciar la conexion con el visual, mas que nada me encarge de la organizacion del equipo para poder avanzar
