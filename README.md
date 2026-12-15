@@ -1,1 +1,1 @@
-# Code-Breaker-Bitacora-4to-4ta
+este dia terminamos de pulir gran parte del juego, estuvimos viendo la logica que sigue el juego como las listas de convinaciones posibles,tambien estuvimos viendo el codigo de las partidas, como definir si una partida termina, como se evalua, los datos que se conectan de las partidas, como funciona el pedir ayuda y poco de pulido mas
