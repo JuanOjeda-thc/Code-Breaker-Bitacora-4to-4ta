@@ -1,1 +1,1 @@
-# Code-Breaker-Bitacora-4to-4ta
+ya una vez terminada las conexiones y mi parte del sql la siguiente parte de la organizacion es ver como podemos hacer las variables, despues de organizar para ver que parte hace cada quien y asi lo estudiamos para hacer el codigo, tratamos de avanzar y logramos crear bastantes public class con las configuraciones y datos basicos que tiene que sacar de la base de datos
