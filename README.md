@@ -1,1 +1,1 @@
-# Code-Breaker-Bitacora-4to-4ta
+en este dia empezamos a buscar las imagenes que se usaran para el visual del juego, mas que nada logramos definir que hace cada imagen y que se supondran que tienen que hacer, tambien empezamos lo basico del juego, tamaño de la ventana en donde se juega, definir las imagenes y sus colores, el menu principal y poco mas
