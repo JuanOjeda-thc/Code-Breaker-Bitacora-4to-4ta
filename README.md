@@ -1,1 +1,1 @@
-# Code-Breaker-Bitacora-4to-4ta
+durante gran parte seguimos con las conexiones y empezamos a ver como ver la estructura de las variables del juego como los intentos, registro de rankings, nodos de intentos, las colas de intentos tambien entre otras, mintras tambien organizaba para ver como podemos seguir avanzando
